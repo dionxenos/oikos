@@ -1,0 +1,7 @@
+discord.py
+requests
+pydantic-settings
+fastapi
+uvicorn
+loguru
+PyNaCl
